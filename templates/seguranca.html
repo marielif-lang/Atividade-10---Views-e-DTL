@@ -1,0 +1,11 @@
+{% if autorizado %}
+    <p style="color: green;">Acesso Concedido</p>
+{% else %}
+    <p style="color: red;">Acesso Negado</p>
+{% endif %}
+
+{% if mostrar_alerta %}
+    <div class="alerta">
+        ⚠️ Alerta: Verifique suas configurações!
+    </div>
+{% endif %}

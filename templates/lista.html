@@ -1,0 +1,11 @@
+<ul>
+    {% for item in itens %}
+    <li>
+        {{ item.nome }} - 
+        <!-- Gerando link reverso seguro -->
+        <a href="{% url 'cardapio:detalhe' item.id %}">
+            Ver Detalhes do Produto
+        </a>
+    </li>
+    {% endfor %}
+</ul>

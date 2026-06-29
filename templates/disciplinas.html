@@ -1,0 +1,7 @@
+{% if disciplinas %}
+    {% for d in disciplinas %}
+        <li>{{ d }}</li>
+    {% endfor %}
+{% else %}
+    <p>Nenhuma disciplina ofertada neste semestre.</p>
+{% endif %}

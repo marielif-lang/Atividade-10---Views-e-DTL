@@ -1,0 +1,15 @@
+<table>
+    <tr>
+        <th>#</th>
+        <th>Nome</th>
+        <th>Matrícula</th>
+    </tr>
+    {% for a in alunos %}
+    <tr>
+        <!-- Auto-contador automático do Django -->
+        <td>{{ forloop.counter }}</td>
+        <td>{{ a.nome }}</td>
+        <td>{{ a.matricula }}</td>
+    </tr>
+    {% endfor %}
+</table>
